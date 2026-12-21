@@ -1,0 +1,8 @@
+Belajar Git Source Control
+
+Nama Lengkap Kamu : Muhammad Ahsanul Mufti
+
+Saya senang belajar Git Source Control di Gamelab Indonesia
+Catatan 1: latihan branch
+
+Catatan 2: uji reset
